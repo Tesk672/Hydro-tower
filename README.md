@@ -1,6 +1,6 @@
 # Hydro-tower
 
-Tuans project — a small, single-level hydroponic tower for our Cyber-Physical Systems course.
+Cyber Physical Systems final project - a small, single-level hydroponic tower for our Cyber-Physical Systems course.
 
 ## Hardware list
 
