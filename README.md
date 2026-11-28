@@ -32,3 +32,7 @@ Users can view sensor readings and alerts online and update system settings, inc
 ### Connection status
 
 The Arduino port assignments are marked as **TBD** and will be updated after the final pin layout is selected.
+
+**Useful links**
+
+[for motion sensor](https://github.com/Seeed-Studio/PIR_Motion_Sensor)
