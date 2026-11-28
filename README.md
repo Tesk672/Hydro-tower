@@ -2,7 +2,7 @@
 
 Tuans project — a small, single-level hydroponic tower for our Cyber-Physical Systems course.
 
-## Components
+## Hardware list
 
 | Component | Purpose in the project |
 |---|---|
