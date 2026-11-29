@@ -6,12 +6,13 @@ Cyber Physical Systems final project — a small, single-level hydroponic tower 
 
 | Component | Model | Function | Arduino connection | Datasheet / reference |
 |---|---|---|---|---|
-| PIR motion sensor | PIR Motion Sensor v1.2 | Detects nearby movement | TBD | [TBD — manufacturer datasheet required](https://www.mouser.com/catalog/specsheets/Seeed_101020020.pdf) (closeset thing to a datasheet.) |
+| Microcontroller board | **Arduino MKR WiFi 1010 — model needs to be verified** | Controls the sensors and water pump and provides Wi-Fi connectivity | Main controller; TBD | [Arduino MKR WiFi 1010 documentation](https://docs.arduino.cc/hardware/mkr-wifi-1010/) |
+| PIR motion sensor | PIR Motion Sensor v1.2 | Detects nearby movement | TBD | [Seeed Studio PIR Motion Sensor reference](https://github.com/Seeed-Studio/PIR_Motion_Sensor) |
 | Air temperature and humidity sensor | DHT11 | Measures ambient temperature and relative humidity | TBD | [DHT11 datasheet](https://www.alldatasheet.com/datasheet-pdf/pdf/1132226/ETC/DHT11.html) |
 | Ultrasonic distance sensor | HC-SR04 | Measures distance and estimates the water level | TBD | [HC-SR04 manual](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) |
-| Water pump | ANSELF Brushless DC Pump DC30C | Circulates water through the hydroponic system | TBD | [[](https://www.mouser.com/catalog/specsheets/Seeed_101020020.pdf)](https://manuals.plus/anself/ultra-quiet-mini-brushless-water-pump-manual) |
-| Water temperature sensor | HY VW-1 106 01 — model uncertain | Measures water temperature | TBD | [TBD — model is currently uncertain](https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf) |
-| Soil moisture sensor module | YL-38 + YL-69 | Measures soil or growing-medium moisture | TBD | [TBD — exact manufacturer documentation required](https://sigrow.com/solutions/soil-mini/?gad_source=1&gad_campaignid=23718194294&gclid=CjwKCAiAlKrYBhBuEiwA4o3xo0Gvh7dJyqYd8CIb_zg7TK8FvTlZTc5ufs0FQxacdteBTyZbMhAYYhoCu3oQAvD_BwE#Get-the-Specs) |
+| Water pump | ANSELF Brushless DC Pump DC30C | Circulates water through the hydroponic system | TBD | Manufacturer/seller documentation TBD |
+| Water temperature sensor | HY VW-1 106 01 — model uncertain | Measures water temperature | TBD | Exact model and datasheet TBD |
+| Soil moisture sensor module | YL-38 + YL-69 | Measures soil or growing-medium moisture | TBD | Exact manufacturer documentation TBD |
 
 ## How it works
 
@@ -32,7 +33,3 @@ Users can view sensor readings and alerts online and update system settings, inc
 ### Connection status
 
 The Arduino port assignments are marked as **TBD** and will be updated after the final pin layout is selected.
-
-**Useful links**
-
-[for motion sensor](https://github.com/Seeed-Studio/PIR_Motion_Sensor)
