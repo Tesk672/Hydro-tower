@@ -4,7 +4,7 @@ Cyber Physical Systems final project — a small, single-level hydroponic tower 
 
 ## System diagram
 
-![Hydroponic tower system diagram](hydro-tower-system-diagram.png)
+![Hydroponic tower system diagram](docs/hydro-tower-system-diagram.png)
 
 ## Hardware list
 
